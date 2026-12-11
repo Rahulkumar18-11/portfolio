@@ -1,322 +1,746 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="stylesheet.css" />
-  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
-  <title>Portfolio</title>
+  <title>Rahul Kumar — Aspiring Cloud &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Rahul Kumar — MCA student (Batch 2027), AWS Academy Cloud Foundations graduate, and Aspiring Cloud Developer skilled in React.js, Node.js, Java, SQL, Docker, Jenkins, AWS, and Azure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
-  <header class="header">
-    <a href="#" class="logo">Portfolio</a>
-    <nav class="navbar">
-      <a href="#home" style="--i:1" class="active">Home</a>
-      <a href="#about" style="--i:2">About</a>
-      <a href="#services" style="--i:3">Skill</a>
-      <a href="#skills" style="--i:4">Project</a>
-      <a href="#contact" style="--i:5">Contact</a>
-       <button id="themeToggle" class="theme-btn">🌙</button>
-    </nav>
+  <div class="blueprint-grid" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Rahul Kumar Home">
+        <span class="brand-mark">RK</span>
+        <span class="brand-text">
+          <strong>Rahul Kumar</strong>
+          <small class="mono">CLOUD // FULL-STACK</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#skills">Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn mono" id="cliToggleBtn" type="button" title="Jump to interactive terminal" aria-label="Focus interactive terminal">
+          <span class="cmd-prefix">&gt;_</span> CLI
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle Light / Dark Control-Plane Theme">
+          <span class="theme-icon" id="themeIcon" aria-hidden="true">&#9790;</span>
+          <span class="theme-label mono" id="themeLabel">DARK</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <!-- Home Section -->
-  <section class="home" id="home">
-    <div class="home-content">
-      <h3>Hello, It's Me</h3>
-      <h1>Rahul Kumar</h1>
-      <h3>And I'm a</h3>
-      <p>
-        I am a web designer.<br><br>
-        BCA student and enthusiastic Web Developer skilled in HTML, CSS, JavaScript, and modern frameworks, eager to create innovative and efficient web solutions.
-      </p>
-      <div class="home-sci">
-        <a href="#" style="--i:7"><i class='bx bxl-whatsapp'></i></a>
-        <a href="#" style="--i:8"><i class='bx bxl-instagram'></i></a>
-        <a href="#" style="--i:9"><i class='bx bxl-twitter'></i></a>
-        <a href="#" style="--i:10"><i class='bx bxl-github'></i></a>
-      </div>
-      <a href="#" class="btn-box">More About Me</a>
-    </div>
-    <div class="photo">
-      <img src="IMG_0958.jpg" width="450px" height="550px" class="rimage" />
-    </div>
-  </section>
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="overview">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill mono">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>OPEN TO CLOUD &amp; JUNIOR CLOUD DEVELOPER ROLES</span>
+          </div>
 
-  <!-- About Section -->
-  <section class="about" id="about">
-    <div class="about-img">
-      <img src="IMG_0958.jpg" width="450px" height="550px" class="rimage">
-    </div>
-    <div class="about-text">
-      <h2>About <span>Me</span></h2>
-      <h4>Web Developer</h4>
-      <p>
-        Aspiring Web Developer pursuing a Bachelor of Computer Applications (BCA) with a strong foundation in front-end.
-        Skilled in building dynamic, responsive web applications and passionate about creating seamless user experiences.
-        Eager to apply my technical expertise and problem-solving abilities to develop scalable and impactful web solutions.
-      </p>
-      <a href="#" class="btn-box">More About Me</a>
-    </div>
-  </section>
+          <h1 class="hero-title">
+            Building, containerizing &amp; scaling
+            <span class="accent-underline">cloud-ready</span> applications.
+          </h1>
 
-  <!-- Services Section -->
-  <section class="services" id="services">
-    <h1 class="sub-title">My <span>Services</span></h1>
-    <div class="container">
-      <div class="service-list">
-        <div>
-          <i class='bx bx-code' style='color:#00eeff'></i>
-          <h2>MYNTRA CLONE</h2>
-          <p>
-            Developed a responsive e-commerce website inspired by Myntra. Features include product listings, filters, a shopping cart, and a visually appealing design.
-            <br>Key Achievements:
-            <ul>
-              <li>Designed an interactive and user-friendly interface.</li>
-              <li>Implemented responsive layouts.</li>
-              <li>Used JavaScript for animations and dynamic elements.</li>
-            </ul>
+          <p class="hero-subtitle">
+            I’m <strong>Rahul Kumar</strong>, an MCA student (Batch 2027) at Chandigarh University and an
+            <strong>AWS Academy Cloud Foundations</strong> graduate. I build full-stack, database-backed
+            web applications and RESTful APIs using <strong>Java</strong>, <strong>JavaScript</strong>,
+            <strong>React.js</strong>, <strong>Node.js/Express</strong>, and <strong>SQL</strong>, paired
+            with working knowledge of <strong>Docker</strong>, <strong>Jenkins CI/CD</strong>,
+            <strong>Microsoft Azure</strong>, and <strong>AWS</strong>.
           </p>
-          <a href="#" class="read">Learn More</a>
-        </div>
-        <div>
-          <i class='bx bx-crop' style='color:#00eeff'></i>
-          <h2>SPOTIFY CLONE</h2>
-          <p>
-            A responsive music streaming platform. Features include music player, playlist UI, and sleek design.
-            <br>Key Achievements:
-            <ul>
-              <li>Clean, interactive interface.</li>
-              <li>Responsive for all devices.</li>
-              <li>Dynamic elements using JavaScript.</li>
-            </ul>
-          </p>
-          <a href="#" class="read">Learn More</a>
-        </div>
-        <div>
-          <i class='bx bxl-apple' style='color:#00eeff'></i>
-          <h2>PORTFOLIO</h2>
-          <p>
-            Designed and developed a responsive portfolio website to showcase projects and skills.
-            <br>Key Achievements:
-            <ul>
-              <li>Professional and clean layout.</li>
-              <li>Mobile-friendly design.</li>
-              <li>Engaging animations with JavaScript.</li>
-            </ul>
-          </p>
-          <a href="#" class="read">Learn More</a>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Skills Section -->
-  <section id="skills">
-    <h1 class="sub-title">My <span>Skills</span></h1>
-    <div class="container1">
-      <div class="Technical-ba">
-        <h1 class="heading1">Technical Skills</h1>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Email Me</span>
+              <span class="mono btn-tag">rk1144900@gmail.com</span>
+            </a>
+            <button class="btn btn-secondary" type="button" id="copyEmailHero" data-copy="rk1144900@gmail.com">
+              <span>Copy Email</span>
+            </button>
+          </div>
 
-        <div class="Bar">
-          <i class='bx bxl-html5' style='color:#c95d2e'></i>
-          <div class="info"><span>HTML</span></div>
-          <div class="progress-line html"><span></span></div>
-        </div>
-
-        <div class="Bar">
-          <i class='bx bxl-css3' style='color:#147bbc'></i>
-          <div class="info"><span>CSS</span></div>
-          <div class="progress-line css"><span></span></div>
-        </div>
-
-        <div class="Bar">
-          <i class='bx bxl-javascript' style='color:#b0bc1e'></i>
-          <div class="info"><span>JavaScript</span></div>
-          <div class="progress-line javascript"><span></span></div>
-        </div>
-
-        <div class="Bar">
-          <i class='bx bxl-python' style='color:#c32ec9'></i>
-          <div class="info"><span>Python</span></div>
-          <div class="progress-line python"><span></span></div>
-        </div>
-
-        <div class="Bar">
-          <i class='bx bxl-react' style='color:#69bcbc'></i>
-          <div class="info"><span>React</span></div>
-          <div class="progress-line react"><span></span></div>
-        </div>
-      </div>
-    
-          
-
-  <div class="Technical-ba">
-    <h1 class="heading1">Professional Skills</h1>
-
-    <!-- Skill Row 1 -->
-     <div class="center">
-    <div class="skill-row">
-      <div class="radial-ba">
-        <svg viewBox="0 0 200 200">
-          <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-          <circle class="path path-1" cx="100" cy="100" r="80"></circle>
-        </svg>
-        <div class="percentage">90%</div>
-      </div>
-      <div class="text">Teamwork</div>
-    </div>
-
-    <!-- Skill Row 2 -->
-    <div class="skill-row">
-      <div class="radial-ba">
-        <svg viewBox="0 0 200 200">
-          <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-          <circle class="path path-2" cx="100" cy="100" r="80"></circle>
-        </svg>
-        <div class="percentage">65%</div>
-      </div>
-      <div class="text">Problem Solving</div>
-    </div>
-
-    <!-- Skill Row 3 -->
-    <div class="skill-row">
-      <div class="radial-ba">
-        <svg viewBox="0 0 200 200">
-          <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-          <circle class="path path-3" cx="100" cy="100" r="80"></circle>
-        </svg>
-        <div class="percentage">75%</div>
-      </div>
-      <div class="text">Communication</div>
-    </div>
-
-    <!-- Skill Row 4 -->
-    <div class="skill-row">
-      <div class="radial-ba">
-        <svg viewBox="0 0 200 200">
-          <circle class="progress-bar" cx="100" cy="100" r="80"></circle>
-          <circle class="path path-4" cx="100" cy="100" r="80"></circle>
-        </svg>
-        <div class="percentage">90%</div>
-      </div>
-      <div class="text">Creativity</div>
-    </div>
-</div>
-  </div>
-</section>
-
-      <!-- Professional Skills -->
-      
-  
-
-  <!-- Projects -->
-  <section id="portfolio">
-    <div class="main-text">
-      <h2>Latest <span>Project</span></h2>
-      <div class="portfolio-content">
-        <div class="row">
-          <img src="123.jpg" alt="Myntra Clone">
-          <div class="layer">
-            <h5>MYNTRA CLONE</h5>
-            <p>Responsive e-commerce UI built using HTML, CSS.</p>
-            <a href="#"><i class='bx bx-link-external'></i></a>
+          <div class="hero-socials mono">
+            <a href="https://www.github.com/Rahulkumar18-11" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <span>GitHub</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <a href="https://www.linkedin.com/in/rahulkumar-526546311" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <span>LinkedIn</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rk1144900@gmail.com" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <span>Gmail</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+            <span class="location-chip">
+              <span aria-hidden="true">&#9678;</span> Yamuna Nagar, Haryana, 135001
+            </span>
           </div>
         </div>
 
-        <div class="row">
-          <img src="999.jpg" alt="Spotify Clone">
-          <div class="layer">
-            <h5>SPOTIFY CLONE</h5>
-            <p>Frontend music player using HTML, CSS & JS.</p>
-            <a href="#"><i class='bx bx-link-external'></i></a>
+        <!-- Right Column: Identity Card + Interactive Console -->
+        <div class="hero-right">
+          <div class="profile-card">
+            <div class="profile-photo-frame">
+              <img src="assets/profile-hd.png" alt="Rahul Kumar — Aspiring Cloud Developer" width="120" height="126" decoding="async" fetchpriority="high" />
+            </div>
+            <div class="profile-meta">
+              <div class="profile-meta-top mono">
+                <span class="profile-id">ID // RAHUL-KUMAR</span>
+                <span class="profile-region">IN-HR</span>
+              </div>
+              <h2 class="profile-name">Rahul Kumar</h2>
+              <p class="profile-role">Aspiring Cloud &amp; Full-Stack Developer</p>
+              <div class="profile-badges mono">
+                <span>MCA Batch 2027</span>
+                <span>AWS Cloud Foundations</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="console-card" aria-label="Interactive developer profile terminal">
+          <div class="console-topbar">
+            <div class="console-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="console-title mono">rahul@cloud-node: ~/resume</span>
+            <span class="console-badge mono">INTERACTIVE</span>
+          </div>
+
+          <div class="console-body mono" id="consoleOutput" tabindex="0" aria-live="polite">
+            <div class="console-line muted"># Welcome to Rahul Kumar's interactive resume console.</div>
+            <div class="console-line muted"># Click a command pill below or type `help` and press Enter.</div>
+            <div class="console-line"><span class="prompt">$</span> whoami</div>
+            <div class="console-result">
+              <strong>Rahul Kumar</strong> — Aspiring Cloud Developer<br />
+              MCA (2025–2027) @ Chandigarh University | AWS Academy Cloud Foundations
+            </div>
+            <div class="console-line"><span class="prompt">$</span> stack --summary</div>
+            <div class="console-result">
+              Cloud: AWS, Microsoft Azure | CI/CD: Docker, Jenkins, Git/GitHub<br />
+              Code: Java, JavaScript, React.js, Node.js, Express.js, SQL
+            </div>
+          </div>
+
+          <div class="console-presets" aria-label="Preset terminal commands">
+            <button type="button" class="preset-btn mono" data-cmd="whoami">whoami</button>
+            <button type="button" class="preset-btn mono" data-cmd="skills">skills</button>
+            <button type="button" class="preset-btn mono" data-cmd="projects">projects</button>
+            <button type="button" class="preset-btn mono" data-cmd="certs">certs</button>
+            <button type="button" class="preset-btn mono" data-cmd="contact">contact</button>
+            <button type="button" class="preset-btn mono" data-cmd="clear">clear</button>
+          </div>
+
+          <form class="console-input-row" id="consoleForm">
+            <label for="consoleInput" class="sr-only">Enter terminal command</label>
+            <span class="prompt mono" aria-hidden="true">rahul@cloud:~$</span>
+            <input
+              type="text"
+              id="consoleInput"
+              class="console-input mono"
+              placeholder="Type a command (help, skills, projects, certs...)"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button type="submit" class="console-run mono">Run</button>
+          </form>
+        </aside>
+        </div>
+      </div>
+
+      <!-- Architectural Telemetry Strip -->
+      <div class="container">
+        <div class="telemetry-strip">
+          <div class="telemetry-item">
+            <span class="telemetry-label mono">CURRENT DEGREE</span>
+            <strong class="telemetry-value">MCA (2025 – 2027)</strong>
+            <span class="telemetry-meta">Chandigarh University, Mohali</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-label mono">CLOUD CREDENTIAL</span>
+            <strong class="telemetry-value">AWS Cloud Foundations</strong>
+            <span class="telemetry-meta">AWS Academy Graduate • 20 hrs</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-label mono">ARCHITECTURE FOCUS</span>
+            <strong class="telemetry-value">3-Tier &amp; REST APIs</strong>
+            <span class="telemetry-meta">React + Node/Express + SQL</span>
+          </div>
+          <div class="telemetry-item">
+            <span class="telemetry-label mono">DEVOPS TOOLING</span>
+            <strong class="telemetry-value">Docker &amp; Jenkins</strong>
+            <span class="telemetry-meta">CI/CD Pipelines • Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index mono">01 // TECHNICAL CAPABILITIES</span>
+            <h2 class="section-title">Cloud, DevOps &amp; Full-Stack Matrix</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter technical skills">
+            <button class="filter-tab active mono" type="button" data-filter="all" role="tab" aria-selected="true">All (7)</button>
+            <button class="filter-tab mono" type="button" data-filter="cloud" role="tab" aria-selected="false">Cloud &amp; DevOps</button>
+            <button class="filter-tab mono" type="button" data-filter="backend" role="tab" aria-selected="false">Backend &amp; Data</button>
+            <button class="filter-tab mono" type="button" data-filter="frontend" role="tab" aria-selected="false">Frontend &amp; Docs</button>
           </div>
         </div>
 
-        <div class="row">
-          <img src="000.jpg" alt="Portfolio Website">
-          <div class="layer">
-            <h5>PORTFOLIO</h5>
-            <p>Personal portfolio site with responsive design.</p>
-            <a href="#"><i class='bx bx-link-external'></i></a>
+        <div class="skills-grid" id="skillsGrid">
+          <article class="skill-card" data-category="cloud">
+            <div class="skill-card-head">
+              <span class="skill-code mono">INFRA-01</span>
+              <span class="skill-tag mono">CLOUD</span>
+            </div>
+            <h3>Cloud Platforms</h3>
+            <p>Foundational cloud architecture, compute, storage, and deployment concepts across major public cloud ecosystems.</p>
+            <ul class="chip-list">
+              <li>Microsoft Azure</li>
+              <li>AWS (Cloud Foundations)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="cloud">
+            <div class="skill-card-head">
+              <span class="skill-code mono">OPS-02</span>
+              <span class="skill-tag mono">DEVOPS</span>
+            </div>
+            <h3>DevOps &amp; CI/CD</h3>
+            <p>Containerizing applications, automating build/test pipelines, and managing collaborative source control.</p>
+            <ul class="chip-list">
+              <li>Docker</li>
+              <li>Jenkins (CI/CD Pipeline)</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-card-head">
+              <span class="skill-code mono">LANG-03</span>
+              <span class="skill-tag mono">CORE</span>
+            </div>
+            <h3>Programming Languages</h3>
+            <p>Object-oriented programming, asynchronous application logic, and relational data querying.</p>
+            <ul class="chip-list">
+              <li>Java</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-card-head">
+              <span class="skill-code mono">API-04</span>
+              <span class="skill-tag mono">BACKEND</span>
+            </div>
+            <h3>Backend &amp; APIs</h3>
+            <p>Designing modular server-side layers and structured RESTful endpoints for client-server data exchange.</p>
+            <ul class="chip-list">
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>RESTful APIs</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-card-head">
+              <span class="skill-code mono">UI-05</span>
+              <span class="skill-tag mono">FRONTEND</span>
+            </div>
+            <h3>Frontend</h3>
+            <p>Responsive layouts, component-driven interfaces, and interactive DOM event handling across devices.</p>
+            <ul class="chip-list">
+              <li>React.js</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-card-head">
+              <span class="skill-code mono">DATA-06</span>
+              <span class="skill-tag mono">DATABASES</span>
+            </div>
+            <h3>Databases</h3>
+            <p>Schema planning, relational storage, structured querying, and clean data organization for full-stack apps.</p>
+            <ul class="chip-list">
+              <li>SQL</li>
+              <li>Database Management</li>
+              <li>Querying &amp; Data Organization</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="frontend">
+            <div class="skill-card-head">
+              <span class="skill-code mono">DOC-07</span>
+              <span class="skill-tag mono">TOOLING</span>
+            </div>
+            <h3>Other Tools &amp; Docs</h3>
+            <p>Clear technical writing for codebases and API specifications alongside everyday productivity suites.</p>
+            <ul class="chip-list">
+              <li>Technical Documentation</li>
+              <li>MS Excel</li>
+              <li>MS Word</li>
+              <li>MS PowerPoint</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index mono">02 // ACADEMIC PROJECTS</span>
+            <h2 class="section-title">Featured Builds &amp; System Architecture</h2>
+          </div>
+          <p class="section-lead">
+            Full-stack and web engineering projects focused on modular layers, RESTful communication, and responsive UI.
+          </p>
+        </div>
+
+        <!-- Flagship Project: Quick Bite -->
+        <article class="project-flagship">
+          <div class="flagship-info">
+            <div class="project-meta mono">
+              <span class="badge-accent">FLAGSHIP FULL-STACK PROJECT</span>
+              <span>FEB 2026 – APR 2026</span>
+            </div>
+
+            <h3>Quick Bite – Food Delivery Application</h3>
+            <p class="project-summary">
+              End-to-end food delivery platform engineered with separated frontend, backend, and database layers—giving
+              a clean architecture suited to cloud deployment and scaling.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Built a full-stack food delivery application using <strong>React.js</strong>, <strong>Node.js/Express</strong>, and a database backend to manage user, menu, cart, and order data.</li>
+              <li>Developed <strong>RESTful APIs</strong> for reliable data exchange between the database and user interface, plus an <strong>admin panel</strong> to monitor and track orders.</li>
+              <li>Separated the application into distinct <strong>frontend, backend, and database tiers</strong>, structured specifically for cloud deployment and horizontal scaling.</li>
+            </ul>
+
+            <div class="card-footer-row">
+              <div class="tech-row mono">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>RESTful APIs</span>
+                <span>Database Backend</span>
+                <span>Admin Panel</span>
+              </div>
+              <a href="https://github.com/Rahulkumar18-11/food-delivery-app" target="_blank" rel="noopener noreferrer" class="inline-link mono">
+                GitHub Repo &#8599;
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive 3-Tier Architecture Explorer -->
+          <div class="arch-explorer" aria-label="Quick Bite 3-Tier Cloud Architecture Explorer">
+            <div class="arch-head">
+              <span class="mono">3-TIER ARCHITECTURE INSPECTOR</span>
+              <button type="button" class="simulate-btn mono" id="simulateRequestBtn">
+                &#9654; Simulate Order Request
+              </button>
+            </div>
+
+            <div class="arch-nodes" role="group" aria-label="Select architecture tier">
+              <button type="button" class="arch-node active" data-tier="frontend">
+                <span class="node-layer mono">TIER 01</span>
+                <strong>Frontend UI</strong>
+                <small class="mono">React.js + Admin View</small>
+              </button>
+              <div class="arch-connector" aria-hidden="true">
+                <span class="packet" id="packet1"></span>
+              </div>
+              <button type="button" class="arch-node" data-tier="backend">
+                <span class="node-layer mono">TIER 02</span>
+                <strong>API Server</strong>
+                <small class="mono">Node.js / Express.js</small>
+              </button>
+              <div class="arch-connector" aria-hidden="true">
+                <span class="packet" id="packet2"></span>
+              </div>
+              <button type="button" class="arch-node" data-tier="database">
+                <span class="node-layer mono">TIER 03</span>
+                <strong>Database</strong>
+                <small class="mono">Users • Menu • Orders</small>
+              </button>
+            </div>
+
+            <div class="arch-detail" id="archDetail">
+              <div class="arch-detail-header">
+                <span class="mono" id="archDetailTag">TIER 01 // PRESENTATION LAYER</span>
+                <span class="arch-status mono" id="archSimStatus">IDLE</span>
+              </div>
+              <p id="archDetailText">
+                Manages interactive menu browsing, cart state, user flows, and the admin order-tracking dashboard in React.js, communicating exclusively via REST APIs.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Projects Grid -->
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-meta mono">
+              <span class="badge-subtle">WEB DEVELOPMENT</span>
+              <span>MAY 2025 – JUN 2025</span>
+            </div>
+            <h3>Portfolio Website</h3>
+            <p class="project-summary">
+              Designed and built a responsive personal portfolio using HTML, CSS, and JavaScript, available as a live demo.
+            </p>
+            <ul class="project-bullets">
+              <li>Focused on clear layout hierarchy and consistent presentation across mobile, tablet, and desktop viewports.</li>
+              <li>Managed codebase revisions and project history cleanly with GitHub.</li>
+            </ul>
+            <div class="card-footer-row">
+              <div class="tech-row mono">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>GitHub</span>
+              </div>
+              <a href="https://github.com/Rahulkumar18-11/portfolio" target="_blank" rel="noopener noreferrer" class="inline-link mono">
+                GitHub Repo &#8599;
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta mono">
+              <span class="badge-subtle">WEB DEVELOPMENT</span>
+              <span>NOV 2024 – DEC 2024</span>
+            </div>
+            <h3>Spotify Clone</h3>
+            <p class="project-summary">
+              Built a responsive music player interface with interactive playback controls driven by JavaScript event handling and structured track data.
+            </p>
+            <ul class="project-bullets">
+              <li>Implemented play, pause, next, and previous track controls using modular JavaScript event listeners.</li>
+              <li>Organized song metadata and playback state through structured JavaScript track objects.</li>
+            </ul>
+
+            <!-- Interactive Mini Track Controller Widget -->
+            <div class="mini-player" aria-label="Interactive track control demo">
+              <div class="mini-player-meta">
+                <span class="mono mini-tag" id="playerStateTag">PAUSED</span>
+                <strong id="trackTitle">Cloud Focus — Lo-Fi Session</strong>
+                <small class="mono" id="trackArtist">Track 01 / 03 • Structured Track Data</small>
+              </div>
+              <div class="mini-player-controls">
+                <button type="button" class="player-btn mono" id="prevTrackBtn" aria-label="Previous track">&laquo;</button>
+                <button type="button" class="player-btn play mono" id="playPauseBtn" aria-label="Play or pause track">Play</button>
+                <button type="button" class="player-btn mono" id="nextTrackBtn" aria-label="Next track">&raquo;</button>
+              </div>
+            </div>
+
+            <div class="card-footer-row">
+              <div class="tech-row mono">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>DOM Events</span>
+              </div>
+              <a href="https://github.com/Rahulkumar18-11/spotify" target="_blank" rel="noopener noreferrer" class="inline-link mono">
+                GitHub Repo &#8599;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index mono">03 // CREDENTIALS &amp; EDUCATION</span>
+            <h2 class="section-title">Academic Path &amp; Certifications</h2>
+          </div>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Education Timeline -->
+          <div class="panel">
+            <div class="panel-head">
+              <span class="mono">EDUCATION TIMELINE</span>
+              <span class="mono muted">2021 – 2027</span>
+            </div>
+
+            <div class="timeline">
+              <div class="timeline-item current">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="mono timeline-date">2025 – 2027 (Current)</span>
+                    <span class="status-tag mono">PURSUING</span>
+                  </div>
+                  <h3>Master of Computer Applications (MCA)</h3>
+                  <p>Chandigarh University, Mohali</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="mono timeline-date">2022 – 2025</span>
+                  </div>
+                  <h3>Bachelor of Computer Applications (BCA)</h3>
+                  <p>Kurukshetra University</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="mono timeline-date">2021 – 2022</span>
+                  </div>
+                  <h3>Higher Secondary Certificate (Class XII)</h3>
+                  <p>Swami Vivekanand Public School</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications & Achievements -->
+          <div class="panel">
+            <div class="panel-head">
+              <span class="mono">CERTIFICATIONS &amp; ACHIEVEMENTS</span>
+              <span class="mono muted">VERIFIED MILESTONES</span>
+            </div>
+
+            <div class="cert-list">
+              <div class="cert-card featured-cert">
+                <div class="cert-badge mono">AWS</div>
+                <div class="cert-body">
+                  <div class="cert-top">
+                    <h3>AWS Academy Graduate – Cloud Foundations</h3>
+                    <span class="mono cert-date">AUG 2026 • 20 HOURS</span>
+                  </div>
+                  <p>Training Badge issued by AWS Academy covering core AWS cloud concepts, services, security, architecture, and pricing.</p>
+                </div>
+              </div>
+
+              <div class="cert-card">
+                <div class="cert-badge mono">ADCA</div>
+                <div class="cert-body">
+                  <div class="cert-top">
+                    <h3>Advanced Diploma in Computer Applications</h3>
+                    <span class="mono cert-date">2022</span>
+                  </div>
+                  <p>Comprehensive foundation in computer applications, office tooling, and core computing workflows.</p>
+                </div>
+              </div>
+
+              <div class="cert-card">
+                <div class="cert-badge mono">3RD</div>
+                <div class="cert-body">
+                  <div class="cert-top">
+                    <h3>Third Position – Photography Competition</h3>
+                    <span class="mono cert-date">2025 • CHANDIGARH UNIVERSITY</span>
+                  </div>
+                  <p>Recognized for visual composition, framing, and attention to detail outside of software engineering.</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section class="Contact" id="contact">
-    <div class="contact-text">
-      <h2>Contact <span>Me</span></h2>
-      <h4>Let's Work Together</h4>
-      <p>Feel free to reach out for collaborations or just a friendly hello 👋</p>
-      <div class="contact-list">
-        <li><i class='bx bxs-send'></i> rk1144900@gmail.com</li>
-        <li><i class='bx bxs-phone'></i> 8708097127</li>
+    <!-- Interpersonal & Hobbies -->
+    <section class="section" id="mindset">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index mono">04 // WORKING STYLE &amp; INTERESTS</span>
+            <h2 class="section-title">Beyond the Terminal</h2>
+          </div>
+        </div>
+
+        <div class="mindset-grid">
+          <article class="mindset-card">
+            <span class="mono mindset-code">SOFT-01</span>
+            <h3>Analytical Mindset</h3>
+            <p>Strong attention to detail and structured problem-solving ability when debugging APIs, queries, and system layers.</p>
+          </article>
+
+          <article class="mindset-card">
+            <span class="mono mindset-code">SOFT-02</span>
+            <h3>Communication &amp; Adaptability</h3>
+            <p>Effective team communication and collaboration, paired with the agility to pick up new cloud and DevOps technologies quickly.</p>
+          </article>
+
+          <article class="mindset-card">
+            <span class="mono mindset-code">SOFT-03</span>
+            <h3>Technical Documentation</h3>
+            <p>Strong documentation and technical writing habits suited for clear codebase READMEs, architecture notes, and API docs.</p>
+          </article>
+
+          <article class="mindset-card accent-card">
+            <span class="mono mindset-code">LIFE-04</span>
+            <h3>Focus &amp; Discipline</h3>
+            <ul class="hobby-list">
+              <li><strong>Listening to music:</strong> Enhances deep focus during long coding and architecture sessions.</li>
+              <li><strong>Regular gym training:</strong> Builds consistency, discipline, and self-motivation every day.</li>
+            </ul>
+          </article>
+        </div>
       </div>
-      <div class="contact-icons">
-        <a href="#"><i class='bx bxl-facebook-circle'></i></a>
-        <a href="#"><i class='bx bxl-twitter'></i></a>
-        <a href="#"><i class='bx bxl-instagram'></i></a>
-        <a href="#"><i class='bx bxl-linkedin'></i></a>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-shell">
+          <div class="contact-left">
+            <div class="contact-identity">
+              <img src="assets/profile-avatar.png" alt="Rahul Kumar" class="contact-avatar" width="64" height="64" decoding="async" />
+              <div>
+                <span class="section-index mono">05 // INITIATE CONNECTION</span>
+                <h2 class="section-title">Let’s Build &amp; Deploy Together</h2>
+              </div>
+            </div>
+            <p class="contact-lead">
+              Looking for a motivated <strong>Cloud Developer</strong> or <strong>Junior Cloud Developer</strong> intern/trainee
+              ready to build full-stack services, write clean API documentation, and containerize cloud workloads? Reach out directly.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <span class="mono contact-label">EMAIL</span>
+                <div class="contact-val-row">
+                  <a href="mailto:rk1144900@gmail.com">rk1144900@gmail.com</a>
+                  <div class="contact-actions-inline">
+                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=rk1144900@gmail.com" target="_blank" rel="noopener noreferrer" class="copy-mini mono">Gmail &#8599;</a>
+                    <button type="button" class="copy-mini mono" data-copy="rk1144900@gmail.com">Copy</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="mono contact-label">PHONE</span>
+                <div class="contact-val-row">
+                  <a href="tel:+918708097127">+91 8708097127</a>
+                  <button type="button" class="copy-mini mono" data-copy="+91 8708097127">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="mono contact-label">LOCATION</span>
+                <div class="contact-val-row">
+                  <span>Yamuna Nagar, Haryana, 135001</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="mono contact-label">PROFILES</span>
+                <div class="contact-links">
+                  <a href="https://www.github.com/Rahulkumar18-11" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                  <a href="https://www.linkedin.com/in/rahulkumar-526546311" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-head">
+              <span class="mono">MESSAGE TO RK1144900@GMAIL.COM</span>
+              <span class="mono muted">DIRECT SEND / GMAIL</span>
+            </div>
+
+            <div class="field">
+              <label for="senderName" class="mono">YOUR NAME</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g., Hiring Manager / Recruiter" required />
+            </div>
+
+            <div class="field">
+              <label for="senderEmail" class="mono">YOUR EMAIL</label>
+              <input type="email" id="senderEmail" name="email" placeholder="name@company.com" required />
+            </div>
+
+            <div class="field">
+              <label for="messageSubject" class="mono">SUBJECT</label>
+              <input type="text" id="messageSubject" name="subject" placeholder="Cloud Developer Role / Collaboration" />
+            </div>
+
+            <div class="field">
+              <label for="messageText" class="mono">MESSAGE</label>
+              <textarea id="messageText" name="message" rows="4" placeholder="Hi Rahul, we'd love to connect about a Cloud / Full-Stack opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="sendDirectBtn">
+              <span>Send Message Directly</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+
+            <div class="form-alt-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="sendViaGmailBtn">
+                <span>Compose in Gmail &#8599;</span>
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm" id="sendViaMailtoBtn">
+                <span>Open Mail App</span>
+              </button>
+            </div>
+
+            <div class="form-status mono" id="formStatus" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono">&copy; <span id="yearSpan"></span> Rahul Kumar • Aspiring Cloud Developer</p>
+      <div class="footer-links mono">
+        <a href="#top">Back to top &uarr;</a>
+        <a href="https://www.github.com/Rahulkumar18-11" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/rahulkumar-526546311" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </div>
+  </footer>
 
-    <div class="contact-form">
-     <form id="contact-form">
-  <input type="text" name="name" id="name" placeholder="Name" required />
-  <input type="email" name="email" id="email" placeholder="Enter Your Email" required />
-  <input type="text" name="subject" id="subject" placeholder="Enter Your Subject" />
-  <textarea name="message" id="message" cols="40" rows="10" placeholder="Enter Your Message"></textarea>
-  <input type="submit" value="Submit" class="send" />
-</form>
+  <!-- Toast notification -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 
-    </div>
-    
-  </section>
-
-  <!-- Footer -->
-  <div class="last-text">
-    <p>Developed with ❤️ by Rahul Kumar © 2024</p>
-  </div>
-  <a href="#" class="top"><i class='bx bx-up-arrow-alt'></i></a>
-
-
-  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-<script>
-  (function(){
-    emailjs.init("G0OivwWIZ9JBgGOhp");
-  })();
-</script>
-<script>
-document.getElementById("contact-form").addEventListener("submit", function(e) {
-  e.preventDefault();
-
-  emailjs.send("service_uq2dbtt", "template_q7bm009", {
-    name: document.getElementById("name").value,
-    email: document.getElementById("email").value,
-    subject: document.getElementById("subject").value,
-    message: document.getElementById("message").value,
-  })
-  .then(function() {
-      alert("Message sent successfully ✅");
-      document.getElementById("contact-form").reset();
-  }, function(error) {
-      alert("Failed to send message ❌");
-      console.log(error);
-  });
-});
-
-const btn=document.getElementById("themeToggle");
-btn.onclick=()=>{
-document.body.classList.toggle("light");
-btn.innerHTML=document.body.classList.contains("light")?"🌞":"🌙";
-}
-</script>
-
+  <script src="script.js"></script>
 </body>
-
 </html>
